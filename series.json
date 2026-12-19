@@ -2507,7 +2507,7 @@
     "lieu_culte": "assets/lieux/camera_cafe.jpg",
     "titre_episode_culte": "Le Stage de survie",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Caméra Café Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/camera_cafe.m4a"
     },
@@ -3493,7 +3493,7 @@
     "lieu_culte": "assets/lieux/h.jpeg",
     "titre_episode_culte": "Une histoire de poste",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "H Main Title",
       "artiste": "DJ Abdel",
       "extrait_audio": "assets/audio/generiques/h.m4a"
     },
@@ -3609,7 +3609,7 @@
     "lieu_culte": "assets/lieux/desperate_housewives.jpg",
     "titre_episode_culte": "Something's Coming (La vie ne tient qu'à un fil)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Desperate Housewives Main Title",
       "artiste": "Danny Elfman",
       "extrait_audio": "assets/audio/generiques/desperate_housewives.m4a"
     },
@@ -3725,7 +3725,7 @@
     "lieu_culte": "assets/lieux/the_mentalist.jpg",
     "titre_episode_culte": "Strawberries and Cream (Les masques tombent)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "The Mentalist Main Title",
       "artiste": "Blake Neely",
       "extrait_audio": "assets/audio/generiques/the_mentalist.m4a"
     },
@@ -4189,7 +4189,7 @@
     "lieu_culte": "assets/lieux/orphan_black.jpg",
     "titre_episode_culte": "The Scandal of Altruism",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Orphan Black Main Title",
       "artiste": "Two Fingers",
       "extrait_audio": "assets/audio/generiques/orphan_black.m4a"
     },
@@ -4247,7 +4247,7 @@
     "lieu_culte": "assets/lieux/heroes.jpg",
     "titre_episode_culte": "Company Man",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Heroes Main Title",
       "artiste": "Wendy Melvoin et Lisa Coleman",
       "extrait_audio": "assets/audio/generiques/heroes.m4a"
     },
@@ -4305,7 +4305,7 @@
     "lieu_culte": "assets/lieux/pluribus.jpg",
     "titre_episode_culte": "We Is Us (On, c'est nous)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Pluribus Main Title",
       "artiste": "Dave Porter",
       "extrait_audio": "assets/audio/generiques/pluribus.m4a"
     },
@@ -4479,7 +4479,7 @@
     "lieu_culte": "assets/lieux/preacher.jpg",
     "titre_episode_culte": "Call and Response (Le Grand Jour)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Preacher Main Title",
       "artiste": "Dave Porter",
       "extrait_audio": "assets/audio/generiques/preacher.m4a"
     },
@@ -5059,7 +5059,7 @@
     "lieu_culte": "assets/lieux/the_haunting_of_hill_house.jpg",
     "titre_episode_culte": "The Bent-Neck Lady (La Dame au cou tordu)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "The Haunting of Hill House Main Title",
       "artiste": "The Newton Brothers",
       "extrait_audio": "assets/audio/generiques/the_haunting_of_hill_house.m4a"
     },
@@ -5117,7 +5117,7 @@
     "lieu_culte": "assets/lieux/le_jeu_de_la_dame.jpg",
     "titre_episode_culte": "End Game (Fin de partie)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Le Jeu de la dame Main Title",
       "artiste": "Carlos Rafael Rivera",
       "extrait_audio": "assets/audio/generiques/le_jeu_de_la_dame.m4a"
     },
@@ -5523,7 +5523,7 @@
     "lieu_culte": "assets/lieux/dix_pour_cent.jpg",
     "titre_episode_culte": "Épisode avec Cécile de France",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Dix pour cent Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/dix_pour_cent.m4a"
     },
@@ -5581,7 +5581,7 @@
     "lieu_culte": "assets/lieux/lupin.jpg",
     "titre_episode_culte": "Le Collier de la Reine",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Lupin Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/lupin.m4a"
     },
@@ -5639,7 +5639,7 @@
     "lieu_culte": "assets/lieux/le_bureau_des_legendes.jpg",
     "titre_episode_culte": "Le test du bar",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Le Bureau des légendes Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/le_bureau_des_legendes.m4a"
     },
@@ -5697,7 +5697,7 @@
     "lieu_culte": "assets/lieux/baron_noir.jpg",
     "titre_episode_culte": "Jupiter",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Baron noir Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/baron_noir.m4a"
     },
@@ -5813,7 +5813,7 @@
     "lieu_culte": "assets/lieux/black_mirror.jpeg",
     "titre_episode_culte": "Hang the DJ",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Black Mirror Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/black_mirror.m4a"
     },
@@ -6103,7 +6103,7 @@
     "lieu_culte": "assets/lieux/mr_robot.jpg",
     "titre_episode_culte": "407 Proxy Authentication Required",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Mr. Robot Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/mr_robot.m4a"
     },
@@ -6161,7 +6161,7 @@
     "lieu_culte": "assets/lieux/gossip_girl.jpg",
     "titre_episode_culte": "Summer, Kind of Wonderful (Fête en blanc)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Gossip Girl Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/gossip_girl.m4a"
     },
@@ -6219,7 +6219,7 @@
     "lieu_culte": "assets/lieux/cobra_kai.jpg",
     "titre_episode_culte": "No Mercy (Sans pitié)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Cobra Kai Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/cobra_kai.m4a"
     },
@@ -6277,7 +6277,7 @@
     "lieu_culte": "assets/lieux/shogun.jpg",
     "titre_episode_culte": "Crimson Sky (Le ciel rouge)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Shōgun Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/shogun.m4a"
     },
@@ -6509,7 +6509,7 @@
     "lieu_culte": "assets/lieux/only_murders_in_the_building.jpg",
     "titre_episode_culte": "The Boy from 6B (Le garçon du 6B)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Only Murders in the Building Main Title",
       "artiste": "Siddhartha Khosla",
       "extrait_audio": "assets/audio/generiques/only_murders_in_the_building.m4a"
     },
@@ -6567,7 +6567,7 @@
     "lieu_culte": "assets/lieux/bridgerton.jpg",
     "titre_episode_culte": "The Duke and I",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Bridgerton Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/bridgerton.m4a"
     },
@@ -6741,7 +6741,7 @@
     "lieu_culte": "assets/lieux/gomorra.jpg",
     "titre_episode_culte": "La fine del giorno (La fin du jour)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Gomorra Main Title",
       "artiste": "[Ajouter artiste]",
       "extrait_audio": "assets/audio/generiques/gomorra.m4a"
     },
@@ -6799,7 +6799,7 @@
     "lieu_culte": "assets/lieux/widow_s_bay.jpg",
     "titre_episode_culte": "Our History (Notre histoire)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Widow's Bay Main Title",
       "artiste": "David Fleming",
       "extrait_audio": "assets/audio/generiques/widow_s_bay.m4a"
     },
@@ -6857,7 +6857,7 @@
     "lieu_culte": "assets/lieux/silo.jpg",
     "titre_episode_culte": "Outside (À l'extérieur)",
     "generique": {
-      "titre": "[Ajouter generique]",
+      "titre": "Silo Main Title",
       "artiste": "Atli Örvarsson",
       "extrait_audio": "assets/audio/generiques/silo.m4a"
     },

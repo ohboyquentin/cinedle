@@ -468,7 +468,7 @@ const THEMES = {
           clueHtml: '',   // lecteur audio, puis les emojis comme indices
           audioSrc: DAILY_SERIES.defi5.generique.extrait_audio,
           emojiHints:{ every:2, max:5 }, revealAfter:10,   // 1 emoji toutes les 2 échecs (5 max), réponse cachée après 10 échecs
-          resultMeta:t=>`${t.generique.titre} · ${t.generique.artiste}`, completionName:'Générique' }) },
+          resultMeta:t=>/^\[Ajouter/.test(t.generique.artiste) ? t.generique.titre : `${t.generique.titre} · ${t.generique.artiste}`, completionName:'Générique' }) },
       { n:6, icon:'🎭', name:'Casting', desc:'Photos des acteurs',
         render: () => renderCastingDefi({ eyebrow:'Défi 6', title:'Devine la série grâce à son casting', labelKey:'titre',
           placeholder:"Tape le titre d'une série...", pool:SERIES, target:DAILY_SERIES.defi6, revealAfter:10,

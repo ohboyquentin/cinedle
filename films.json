@@ -16525,5 +16525,205 @@
       }
     ],
     "saga": "Men in Black"
+  },
+  {
+    "id": "film_309",
+    "titre": "Bugonia",
+    "realisateur": "Yorgos Lanthimos",
+    "annee": 2025,
+    "genre": "Comédie",
+    "pays": "États-Unis",
+    "duree_minutes": 118,
+    "acteur_principal": "Emma Stone",
+    "affiche": "assets/affiches/bugonia.jpg",
+    "repliques_cultes": [
+      "I follow a very strict reverse-aging diet and therapy program. It's very expensive, as you can imagine, but I'm not an alien."
+    ],
+    "replique_vf": "Je suis un régime anti-âge et un programme thérapeutique très stricts. C'est très cher, comme vous pouvez l'imaginer, mais je ne suis pas une extraterrestre.",
+    "images_defi6": {
+      "difficile": "assets/images/bugonia_difficile.jpg",
+      "moyenne": "assets/images/bugonia_moyenne.jpg",
+      "facile": "assets/images/bugonia_facile.jpg"
+    },
+    "emojis": [
+      "🐝",
+      "👽",
+      "💊",
+      "🪒",
+      "⛓️",
+      "🛸"
+    ],
+    "casting": [
+      {
+        "nom": "Aidan Delbis",
+        "photo": "https://image.tmdb.org/t/p/w185/k9xKpm9cVryO3dgdsyxvC46FyBW.jpg"
+      },
+      {
+        "nom": "Stavros Halkias",
+        "photo": "https://image.tmdb.org/t/p/w185/ifNnV7bO0DHzDEn1Dr5lKYW1mkp.jpg"
+      },
+      {
+        "nom": "Alicia Silverstone",
+        "photo": "https://image.tmdb.org/t/p/w185/pyxqkP4i0ubVdoRe5hoiiiwkHkb.jpg"
+      },
+      {
+        "nom": "Jesse Plemons",
+        "photo": "https://image.tmdb.org/t/p/w185/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+      },
+      {
+        "nom": "Emma Stone",
+        "photo": "https://image.tmdb.org/t/p/w185/mstXxlDqhoK0s0molsNpskJ1wLH.jpg"
+      }
+    ]
+  },
+  {
+    "id": "film_310",
+    "titre": "Midsommar",
+    "realisateur": "Ari Aster",
+    "annee": 2019,
+    "genre": "Horreur",
+    "pays": "États-Unis",
+    "duree_minutes": 148,
+    "acteur_principal": "Florence Pugh",
+    "affiche": "assets/affiches/midsommar.jpg",
+    "repliques_cultes": [
+      "All of our oracles are deliberate products of incest."
+    ],
+    "replique_vf": "Tous nos oracles sont des produits délibérés de la consanguinité.",
+    "images_defi6": {
+      "difficile": "assets/images/midsommar_difficile.jpg",
+      "moyenne": "assets/images/midsommar_moyenne.jpg",
+      "facile": "assets/images/midsommar_facile.jpg"
+    },
+    "emojis": [
+      "🌼",
+      "👑",
+      "🇸🇪",
+      "☀️",
+      "🐻",
+      "🔥"
+    ],
+    "casting": [
+      {
+        "nom": "Vilhelm Blomgren",
+        "photo": "https://image.tmdb.org/t/p/w185/uxfGg0gwEJS6CvY0PMNk90yoO71.jpg"
+      },
+      {
+        "nom": "William Jackson Harper",
+        "photo": "https://image.tmdb.org/t/p/w185/5Oy037YttIweiqNGaErkalNmH0G.jpg"
+      },
+      {
+        "nom": "Jack Reynor",
+        "photo": "https://image.tmdb.org/t/p/w185/vbPewOkSGGQl93wgshDlczMqiOk.jpg"
+      },
+      {
+        "nom": "Will Poulter",
+        "photo": "https://image.tmdb.org/t/p/w185/9blYMaj79VGC6BHTLmJp3V5S8r3.jpg"
+      },
+      {
+        "nom": "Florence Pugh",
+        "photo": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+      }
+    ]
+  },
+  {
+    "id": "film_311",
+    "titre": "Sinners",
+    "realisateur": "Ryan Coogler",
+    "annee": 2025,
+    "genre": "Horreur",
+    "pays": "États-Unis",
+    "duree_minutes": 137,
+    "acteur_principal": "Michael B. Jordan",
+    "affiche": "assets/affiches/sinners.jpg",
+    "repliques_cultes": [
+      "You keep dancing with the devil… one day he's gonna follow you home."
+    ],
+    "replique_vf": "Continue à danser avec le diable… Un jour, il te suivra jusqu'à chez toi.",
+    "images_defi6": {
+      "difficile": "assets/images/sinners_difficile.jpg",
+      "moyenne": "assets/images/sinners_moyenne.jpg",
+      "facile": "assets/images/sinners_facile.jpg"
+    },
+    "emojis": [
+      "🎸",
+      "👬",
+      "🍺",
+      "🧛",
+      "🌙",
+      "🧄"
+    ],
+    "casting": [
+      {
+        "nom": "Miles Caton",
+        "photo": "https://image.tmdb.org/t/p/w185/yff2DK1Sc2baRGHbSfcmwMwX8HW.jpg"
+      },
+      {
+        "nom": "Wunmi Mosaku",
+        "photo": "https://image.tmdb.org/t/p/w185/vp7qDA7cYZj0MDYk1k4wysmznnN.jpg"
+      },
+      {
+        "nom": "Jack O'Connell",
+        "photo": "https://image.tmdb.org/t/p/w185/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
+      },
+      {
+        "nom": "Hailee Steinfeld",
+        "photo": "https://image.tmdb.org/t/p/w185/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+      },
+      {
+        "nom": "Michael B. Jordan",
+        "photo": "https://image.tmdb.org/t/p/w185/515xNvaMC6xOEOlo0sFqW69ZqUH.jpg"
+      }
+    ]
+  },
+  {
+    "id": "film_312",
+    "titre": "The Witch",
+    "realisateur": "Robert Eggers",
+    "annee": 2015,
+    "genre": "Horreur",
+    "pays": "États-Unis",
+    "duree_minutes": 92,
+    "acteur_principal": "Anya Taylor-Joy",
+    "affiche": "assets/affiches/the_witch.jpg",
+    "repliques_cultes": [
+      "Wouldst thou like to live deliciously?"
+    ],
+    "replique_vf": "Aimerais-tu vivre délicieusement ?",
+    "images_defi6": {
+      "difficile": "assets/images/the_witch_difficile.jpg",
+      "moyenne": "assets/images/the_witch_moyenne.jpg",
+      "facile": "assets/images/the_witch_facile.jpg"
+    },
+    "emojis": [
+      "🐐",
+      "🌲",
+      "👶",
+      "🍎",
+      "🌽",
+      "🧹"
+    ],
+    "casting": [
+      {
+        "nom": "Ellie Grainger",
+        "photo": "https://image.tmdb.org/t/p/w185/xtHBycgP3n8GylCvrbuSFRARmYX.jpg"
+      },
+      {
+        "nom": "Harvey Scrimshaw",
+        "photo": "https://image.tmdb.org/t/p/w185/yXUUNfiPo6O9QnEP3J0ynfxLSO1.jpg"
+      },
+      {
+        "nom": "Kate Dickie",
+        "photo": "https://image.tmdb.org/t/p/w185/mlFYUmZycpRa7TGgDTfP0xanE1Q.jpg"
+      },
+      {
+        "nom": "Ralph Ineson",
+        "photo": "https://image.tmdb.org/t/p/w185/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+      },
+      {
+        "nom": "Anya Taylor-Joy",
+        "photo": "https://image.tmdb.org/t/p/w185/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
+      }
+    ]
   }
 ]
